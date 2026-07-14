@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm Sri Barath G</h1>
-<h3 align="center">I am an AI & Data Science Engineering Student focused on building Automation , intelligent and scalable systems. My interests lie in Artificial Intelligence, Data Science, Cloud Computing, and DevOps. I prioritize practical learning by consistently working on real-world, project-driven development. I am strengthening my skills in system design,  AI & automation, and deployment to build production-ready solutions. Committed to continuous learning and disciplined execution, I am growing into a technically strong and future-ready AI Engineer.</h3>
+<h3 align="center">I am an AI & Data Science Engineering Student focused on building Automation , intelligent and scalable systems. My interests lie in Artificial Intelligence, Data Science, Cloud Computing, and DevOps. I prioritize practical learning by consistently working on real-world, project-driven development. I am strengthening my skills in system design,  AI & Automation, and deployment to build production-ready solutions. Committed to continuous learning and disciplined execution, I am growing into a technically strong and future-ready AI Engineer.</h3>
 
 - 🔭 I’m currently working on [Finpal](https://github.com/VinuKarthick7/FinPal.git)
 - 📫 How to reach me **gsribarath@gmail.com**
